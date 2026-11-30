@@ -1,0 +1,13 @@
+{
+	"name": "jlbelanger/ci",
+	"description": "Code style guide.",
+	"version": "1.0.0",
+	"type": "library",
+	"license": "GPL-3.0-only",
+	"require": {
+		"php": "^8.4"
+	},
+	"require-dev": {
+		"squizlabs/php_codesniffer": "^4.0.4"
+	}
+}
