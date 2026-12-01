@@ -56,6 +56,16 @@ export default defineConfig([
 				indent: 'tab',
 				semi: true,
 			}).rules,
+			'@stylistic/operator-linebreak': [
+				'error',
+				'after',
+				{
+					'overrides': {
+						'?': 'before',
+						':': 'before',
+					},
+				},
+			],
 			'@stylistic/array-bracket-newline': ['error', 'consistent'],
 			'@stylistic/arrow-parens': ['error', 'always'],
 			'@stylistic/brace-style': ['error', '1tbs'],

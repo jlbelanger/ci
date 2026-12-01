@@ -1,4 +1,5 @@
 {
+	"experimentalOperatorPosition": "start",
 	"printWidth": 130,
 	"singleQuote": true,
 	"tabWidth": 2
