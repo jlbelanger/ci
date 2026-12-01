@@ -19,6 +19,6 @@ export default {
 		'@stylistic/number-no-trailing-zeros': true,
 		'@stylistic/selector-combinator-space-after': 'always',
 		'@stylistic/selector-combinator-space-before': 'always',
-		'@stylistic/string-quotes': 'single'
-	}
+		'@stylistic/string-quotes': 'single',
+	},
 };

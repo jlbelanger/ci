@@ -39,7 +39,7 @@ export default defineConfig([
 		files: ['**/*.{js,jsx,mjs}'],
 		extends: [
 			js.configs.recommended,
-			importPlugin.flatConfigs.recommended,
+			importPlugin.flatConfigs.recommended, // eslint-disable-line import-x/no-named-as-default-member
 		],
 		languageOptions: {
 			globals: {

@@ -24,10 +24,7 @@ import { defineConfig } from 'eslint/config';
 import ci from '@jlbelanger/ci/eslint';
 import react from '@jlbelanger/ci/eslint-react';
 
-export default defineConfig([
-	...ci,
-	...react,
-]);
+export default defineConfig([...ci, ...react]);
 ```
 
 Add `phpcs.xml`:

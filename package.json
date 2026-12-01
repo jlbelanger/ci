@@ -9,11 +9,11 @@
 		"url": "https://github.com/jlbelanger/ci.git"
 	},
 	"scripts": {
-		"fix:prettier": "npx prettier --config node_modules/@jlbelanger/ci/.prettierrc . --write",
-		"lint:css": "npx stylelint '**/*.css'",
+		"fix:prettier": "npx prettier . --write",
+		"lint": "npm run lint:js && npm run lint:prettier",
 		"lint:js": "npx eslint .",
 		"lint:php": "./vendor/bin/phpcs --standard=phpcs.xml .",
-		"lint:prettier": "npx prettier --config node_modules/@jlbelanger/ci/.prettierrc . --check"
+		"lint:prettier": "npx prettier . --check"
 	},
 	"dependencies": {
 		"@eslint-react/eslint-plugin": "^5.30.6",
