@@ -63,7 +63,7 @@ Add to `package.json`:
 
 - [Git](https://git-scm.com/)
 - [Node](https://nodejs.org/)
-- PHP 8.5+
+- PHP 8.6+
 - [Composer](https://getcomposer.org/)
 
 ### Setup
