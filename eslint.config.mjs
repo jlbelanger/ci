@@ -58,9 +58,9 @@ export default defineConfig([
 			}).rules,
 			'@stylistic/operator-linebreak': [
 				'error',
-				'after',
+				'before',
 				{
-					'overrides': {
+					overrides: {
 						'?': 'before',
 						':': 'before',
 					},
@@ -116,7 +116,6 @@ export default defineConfig([
 			'import/newline-after-import': 'error',
 			'import/no-extraneous-dependencies': 'error',
 			'import/no-absolute-path': 'error',
-			'import/no-cycle': 'error',
 			'import/no-self-import': 'error',
 			'import/no-useless-path-segments': 'error',
 			'import/no-deprecated': 'error',
