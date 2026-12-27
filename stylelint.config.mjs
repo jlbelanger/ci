@@ -3,6 +3,12 @@ export default {
 	plugins: ['stylelint-order', '@stylistic/stylelint-plugin'],
 	rules: {
 		'declaration-no-important': true,
+		'declaration-block-no-redundant-longhand-properties': [
+			true,
+			{
+				ignoreLonghands: ['border-color', 'border-style', 'border-width'],
+			},
+		],
 		'media-feature-name-no-unknown': null,
 		'no-descending-specificity': null,
 		'order/properties-alphabetical-order': true,
